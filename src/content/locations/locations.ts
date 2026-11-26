@@ -15,6 +15,7 @@
 
 // To add a city: import its data file here...
 import oshawa from "./oshawa-criminal-lawyer";
+import hamilton from "./hamilton-criminal-lawyer";
 
 export { SITE_URL, SITE_NAME } from "@/content/blog/posts";
 
@@ -74,6 +75,7 @@ export interface Location {
 export const locations: Location[] = [
     // ...then add it here (order doesn't matter; lists are sorted by city name):
     oshawa,
+    hamilton,
 ];
 
 export function getLocation(slug: string): Location | undefined {
