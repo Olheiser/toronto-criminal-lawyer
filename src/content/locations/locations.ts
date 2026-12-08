@@ -17,6 +17,7 @@
 import oshawa from "./oshawa-criminal-lawyer";
 import hamilton from "./hamilton-criminal-lawyer";
 import mississauga from "./mississauga-criminal-lawyer";
+import sudbury from "./sudbury-criminal-lawyer";
 
 export { SITE_URL, SITE_NAME } from "@/content/blog/posts";
 
@@ -78,6 +79,7 @@ export const locations: Location[] = [
     oshawa,
     hamilton,
     mississauga,
+    sudbury,
 ];
 
 export function getLocation(slug: string): Location | undefined {
