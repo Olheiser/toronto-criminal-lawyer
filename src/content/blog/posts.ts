@@ -16,6 +16,7 @@ import type { ComponentType } from "react";
 // To add a post: import its body component here...
 // import WhatHappensAtABailHearing from "./posts/what-happens-at-a-bail-hearing";
 import CanadaWideWarrantsEtobicokeShooting from "./posts/canada-wide-warrants-etobicoke-shooting";
+import FordGovernmentCriminalCodeChangesHomeInvasions from "./posts/ford-government-criminal-code-changes-home-invasions";
 
 export interface BlogPost {
     /** URL slug: lowercase-kebab-case, unique. Becomes /blog/<slug> */
@@ -71,6 +72,22 @@ export const posts: BlogPost[] = [
             height: 768,
         },
         Body: CanadaWideWarrantsEtobicokeShooting,
+    },
+    {
+        slug: "ford-government-criminal-code-changes-home-invasions",
+        title: "Ford Government Demands Criminal Code Changes for Home Invasions",
+        metaTitle: "Ontario Premier Doug Ford Seeks Home Invasion Law Changes",
+        metaDescription: "Ontario Premier Doug Ford is asking Ottawa to amend the Criminal Code to clarify self-defence for homeowners facing home invasions. Here's the current law.",
+        excerpt: "Ontario Premier Doug Ford is calling on Ottawa to amend the Criminal Code to strengthen and clarify legal protections for homeowners facing violent home invasions. Here's what Canadian law currently says about defending your home.",
+        datePublished: "2026-12-09",
+        dateModified: "2026-12-09",
+        image: {
+            src: "https://imagedelivery.net/8au6u53Ph6mHP5o5AhlVXQ/02fec7a7-df0f-487d-ecd6-cfa672cf1f00/public",
+            alt: "House decorated with holiday lights at night with a red car parked out front",
+            width: 1152,
+            height: 768,
+        },
+        Body: FordGovernmentCriminalCodeChangesHomeInvasions,
     },
 ];
 
