@@ -181,6 +181,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/practice-areas/property-crimes/theft`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/practice-areas/property-crimes/robbery`,
       lastModified: new Date(),
       changeFrequency: 'weekly',

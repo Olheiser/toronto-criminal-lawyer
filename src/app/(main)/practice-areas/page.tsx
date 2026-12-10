@@ -73,7 +73,7 @@ export default function Page() {
                 <p><strong>Property Crimes Include</strong></p>
                 <ul className={`${styles.contentList} ${styles.contentBreak}`}>
                     <li><Link href="/practice-areas/property-crimes/robbery">Robbery</Link></li>
-                    <li>Theft</li>
+                    <li><Link href="/practice-areas/property-crimes/theft">Theft</Link></li>
                     <li>Break and Enter</li>
                     <li>Extortion</li>
                     <li>Mischief</li>

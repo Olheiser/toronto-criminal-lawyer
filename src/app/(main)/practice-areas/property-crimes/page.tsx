@@ -18,10 +18,10 @@ export default function Page() {
             <div className={`${styles.categoryContainer} ${styles.pageContainer}`}>
                 <section className={`${styles.pageContent} ${styles.categoryBody}`}>
                     <article className={styles.categoryCard}>
-                        <h2 className={styles.categoryHeading}>Theft</h2>
-                        <p className={styles.categoryCopy}><strong>Theft</strong> is the act of taking someone else&apos;s property without their consent, unless you genuinely believe that the property is rightfully yours. It does not matter if you only intend to possess the item temporarily. This offence also includes the act of converting someone else&apos;s property for your own benefit.</p>
+                        <h2 className={styles.categoryHeading}><Link href="/practice-areas/property-crimes/theft">Theft</Link></h2>
+                        <p className={styles.categoryCopy}><strong><Link href="/practice-areas/property-crimes/theft">Theft</Link></strong> is the act of taking someone else&apos;s property without their consent, unless you genuinely believe that the property is rightfully yours. It does not matter if you only intend to possess the item temporarily. This offence also includes the act of converting someone else&apos;s property for your own benefit.</p>
                         <p className={styles.categoryLearnMore}>
-                            Learn more about <strong>Theft</strong>
+                            Learn more about <strong><Link href="/practice-areas/property-crimes/theft">Theft</Link></strong>
                         </p>
                     </article>
 

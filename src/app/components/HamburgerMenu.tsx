@@ -241,6 +241,7 @@ const HamburgerMenu = () => {
                             <ul className={`${styles.subDropdown} ${
                                         activeSubDropdown === 4 ? styles.showSubDropdown : ""
                                     }`}>
+                                <li><Link href="/practice-areas/property-crimes/theft" className={pathname === "/practice-areas/property-crimes/theft" ? styles.active : ""}>Theft</Link></li>
                                 <li><Link href="/practice-areas/property-crimes/robbery">Robbery</Link></li>
                             </ul>
                         </li>
