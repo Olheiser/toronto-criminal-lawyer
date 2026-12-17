@@ -24,7 +24,8 @@ const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, className }) => {
     const specialCases: Record<string, string> = {
         faq: "FAQ", // Ensure "FAQ" is always in all caps
         "should-i-plead-guilty": "Should I Plead Guilty?", // Include the question mark
-        "can-i-beat-the-charges": "Can I Beat the Charges?" // Include the question mark
+        "can-i-beat-the-charges": "Can I Beat the Charges?", // Include the question mark
+        "driving-over-08": "Driving Over .08" // Restore the decimal point dropped from the slug
     };
 
     const breadcrumbs = pathParts.map((part, index) => {

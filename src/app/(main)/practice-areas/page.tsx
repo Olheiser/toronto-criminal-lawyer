@@ -23,7 +23,7 @@ export default function Page() {
                 <ul className={`${styles.contentList} ${styles.contentBreak}`}>
                     <li><Link href="/practice-areas/driving-offences/impaired-driving">Impaired Driving</Link></li>
                     <li>Refusing a Breathalyzer or Drug Test</li>
-                    <li>Driving Over .08</li>
+                    <li><Link href="/practice-areas/driving-offences/driving-over-08">Driving Over .08</Link></li>
                     <li>Dangerous Driving</li>
                     <li>Failure to Stop at an Accident</li>
                     <li>Operation While Prohibited</li>

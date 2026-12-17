@@ -151,6 +151,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/practice-areas/driving-offences/driving-over-08`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/practice-areas/fraud-charges`,
       lastModified: new Date(),
       changeFrequency: 'weekly',

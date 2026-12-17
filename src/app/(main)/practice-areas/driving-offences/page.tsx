@@ -34,10 +34,10 @@ export default function Page() {
                     </article>
 
                     <article className={styles.categoryCard}>
-                        <h2 className={styles.categoryHeading}>Driving Over .08</h2>
+                        <h2 className={styles.categoryHeading}><Link href="/practice-areas/driving-offences/driving-over-08">Driving Over .08</Link></h2>
                         <p className={styles.categoryCopy}>It is a criminal offence to have a blood alcohol concentration (BAC) of .08 percent or higher within 2 hours of operating a conveyance.</p>
                         <p className={styles.categoryLearnMore}>
-                            Learn more about <strong><span className={styles.learnMoreLink}>Driving Over .08</span></strong>
+                            Learn more about <strong><Link href="/practice-areas/driving-offences/driving-over-08">Driving Over .08</Link></strong>
                         </p>
                     </article>
 

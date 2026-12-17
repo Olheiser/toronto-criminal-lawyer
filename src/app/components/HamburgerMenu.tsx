@@ -181,6 +181,7 @@ const HamburgerMenu = () => {
                                         activeSubDropdown === 1 ? styles.showSubDropdown : ""
                                     }`}>
                                 <li><Link href="/practice-areas/driving-offences/impaired-driving">Impaired Driving</Link></li>
+                                <li><Link href="/practice-areas/driving-offences/driving-over-08" className={pathname === "/practice-areas/driving-offences/driving-over-08" ? styles.active : ""}>Driving Over .08</Link></li>
                             </ul>
                         </li>
                         {/* Submenu Level 1 -> Fraud Charges*/}
