@@ -17,6 +17,7 @@ import type { ComponentType } from "react";
 // import WhatHappensAtABailHearing from "./posts/what-happens-at-a-bail-hearing";
 import CanadaWideWarrantsEtobicokeShooting from "./posts/canada-wide-warrants-etobicoke-shooting";
 import FordGovernmentCriminalCodeChangesHomeInvasions from "./posts/ford-government-criminal-code-changes-home-invasions";
+import TorontoPokemonCardStoreBreakIns from "./posts/toronto-pokemon-card-store-break-ins";
 
 export interface BlogPost {
     /** URL slug: lowercase-kebab-case, unique. Becomes /blog/<slug> */
@@ -88,6 +89,22 @@ export const posts: BlogPost[] = [
             height: 768,
         },
         Body: FordGovernmentCriminalCodeChangesHomeInvasions,
+    },
+    {
+        slug: "toronto-pokemon-card-store-break-ins",
+        title: "Toronto-Area Pokémon Card Stores Targeted in Series of Break-Ins",
+        metaTitle: "Pokémon Card Store Break-Ins | Toronto Criminal Lawyer",
+        metaDescription: "Three GTA trading card stores in Markham and Ajax were hit by vehicle-ramming break-ins. Learn what charges, including theft over $5,000, could apply.",
+        excerpt: "Three trading card stores in Markham and Ajax have been targeted in similar break-ins involving vehicles driven through their storefronts. Here's what criminal charges could arise.",
+        datePublished: "2026-12-16",
+        dateModified: "2026-12-16",
+        image: {
+            src: "https://imagedelivery.net/8au6u53Ph6mHP5o5AhlVXQ/c9a5f3cd-ded3-4c94-552e-3da46fa6bb00/public",
+            alt: "Fanned stack of Pokémon trading cards lying face down on a blue fabric surface",
+            width: 1112,
+            height: 768,
+        },
+        Body: TorontoPokemonCardStoreBreakIns,
     },
 ];
 
