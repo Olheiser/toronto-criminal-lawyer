@@ -23,7 +23,7 @@ const mississauga: Location = {
             addressLines: ["7755 Hurontario Street", "Brampton, ON L6W 4T1"],
             phone: "905-456-4700",
             mapsUrl: "https://www.google.com/maps/search/?api=1&query=7755+Hurontario+Street+Brampton+ON+L6W+4T1",
-            note: "The Ontario Court of Justice and the Superior Court of Justice for Peel Region both sit here, and this is where Mississauga criminal charges are heard. Set-date appearances run remotely, Monday to Friday: Courtroom 204 for people with a lawyer and Courtroom 307 for people representing themselves. The Mississauga courthouse on Burnhamthorpe Road hears only provincial offences such as traffic tickets, not criminal charges.",
+            note: "The Ontario Court of Justice and the Superior Court of Justice for Peel Region both sit here, and this is where Mississauga criminal charges are heard. Set-date appearances run remotely, Monday to Friday, with separate lists for people who have a lawyer and people representing themselves. The Mississauga courthouse on Burnhamthorpe Road hears only provincial offences such as traffic tickets, not criminal charges.",
             image: {
                 src: "https://imagedelivery.net/8au6u53Ph6mHP5o5AhlVXQ/a5688810-cb2c-4365-ab1d-79efe6afa900/public",
                 alt: "Ontario Court of Justice building in Brampton",
@@ -61,7 +61,7 @@ const mississauga: Location = {
         },
     ],
     datePublished: "2026-12-01",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-21",
 };
 
 export default mississauga;
