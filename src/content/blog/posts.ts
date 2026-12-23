@@ -17,6 +17,7 @@ import type { ComponentType } from "react";
 // import WhatHappensAtABailHearing from "./posts/what-happens-at-a-bail-hearing";
 import CanadaWideWarrantsEtobicokeShooting from "./posts/canada-wide-warrants-etobicoke-shooting";
 import FordGovernmentCriminalCodeChangesHomeInvasions from "./posts/ford-government-criminal-code-changes-home-invasions";
+import TorontoAreaAutoTheftInvestigation from "./posts/toronto-area-auto-theft-investigation";
 import TorontoPokemonCardStoreBreakIns from "./posts/toronto-pokemon-card-store-break-ins";
 
 export interface BlogPost {
@@ -105,6 +106,22 @@ export const posts: BlogPost[] = [
             height: 768,
         },
         Body: TorontoPokemonCardStoreBreakIns,
+    },
+    {
+        slug: "toronto-area-auto-theft-investigation",
+        title: "Man Facing 53 Auto Theft Charges Following Toronto-Area Investigation",
+        metaTitle: "Man Facing 53 Auto Theft Charges | Toronto Criminal Lawyer",
+        metaDescription: "Four men face 158 criminal charges following a Toronto-area auto theft investigation. Learn about the investigation and Canada's motor vehicle theft penalties.",
+        excerpt: "Four Mississauga men face 158 criminal charges after a five-month Peel Regional Police investigation into an alleged auto theft network. Here's what Canadian law says about motor vehicle theft.",
+        datePublished: "2026-12-23",
+        dateModified: "2026-12-23",
+        image: {
+            src: "https://imagedelivery.net/8au6u53Ph6mHP5o5AhlVXQ/9b279c5a-0e2f-47f7-6c8e-226af93e6300/public",
+            alt: "Silver sedan and motorcycle parked outside a building at night",
+            width: 1152,
+            height: 768,
+        },
+        Body: TorontoAreaAutoTheftInvestigation,
     },
 ];
 
